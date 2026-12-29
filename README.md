@@ -1,16 +1,19 @@
-## Hi there 👋
+Hi, I'm Mohit Srivastava
 
-<!--
-**srimohit/srimohit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data engineering architect. I build data pipelines on Databricks and Azure, and AI agents with LangChain, LangGraph and Claude Code.
 
-Here are some ideas to get you started:
+Featured projects
+Project	What it does
+flight-bookings-declarative-pipeline	Databricks pipeline with Auto Loader, data quality rules, quarantine and change history
+claude_x_databricks	Flight bookings job and dashboard on Databricks serverless
+langgraph-agent	Document Q&A agent that checks its search results before it answers
+RAG	Step-by-step RAG notebooks with LangChain, OpenAI and Chroma
+claude	Four-stage data pipeline built as Claude Code skills
+ADF	Azure Data Factory patterns, including watermark-based incremental loads
+Tools I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Databricks, Apache Spark, Delta Lake, Azure Data Factory, Python, SQL, LangChain, LangGraph, Claude Code
+
+Connect
+
+linkedin.com/in/mohit-srivastava-799bb3175 | YouTube: DataCraftAI
