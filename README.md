@@ -2,8 +2,9 @@
 
 # Hi, I'm Mohit
 
-I'm a data engineering architect. I build data pipelines on Databricks and Azure, and AI agents with LangChain, LangGraph and Claude Code.
+I'm a data engineering architect at **Neuralem**, based in Gurgaon, India. I build data pipelines on Databricks and Azure, and AI agents with LangChain, LangGraph and Claude Code.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF6B4A?style=for-the-badge)](https://claude.ai/artifact/3kZjhXYUSfHkC4gU29T13T)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/mohit-srivastava-799bb3175)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@DataCraftAIMohit)
 
